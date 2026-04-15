@@ -10,7 +10,11 @@ const app = express();
 app.use(express.json()); // built-in body parser
 app.use(
   cors({
-    origin: "https://fullstack-frontend-kappa-eight.vercel.app",
+    origin: [
+      "https://fullstack-frontend-kappa-eight.vercel.app",
+      "https://fullstack-frontend-o0etiiehx-surajkadukar777-5661s-projects.vercel.app",
+      "http://localhost:5173",
+    ],
   }),
 );
 
