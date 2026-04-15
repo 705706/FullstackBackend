@@ -8,7 +8,11 @@ dotenv.config({ path: "./.env" }); // load env from server folder
 
 const app = express();
 app.use(express.json()); // built-in body parser
-app.use(cors());
+app.use(
+  cors({
+    origin: "https://fullstack-frontend-kappa-eight.vercel.app",
+  }),
+);
 
 const PORT = process.env.PORT || 7000;
 const MONGOURL = process.env.MONGO_URL;
